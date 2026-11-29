@@ -278,7 +278,7 @@
   ["Getting to <em>Thoddoo</em>","الوصول إلى <em>ثودو</em>","Как добраться <em>до Тодду</em>","Anreise <em>nach Thoddoo</em>","Venir à <em>Thoddoo</em>","Come arrivare <em>a Thoddoo</em>"],
   ["Say hello <em>to the family</em>","سلّم <em>على العائلة</em>","Передайте привет <em>семье</em>","Sagen Sie <em>der Familie</em> Hallo","Dites bonjour <em>à la famille</em>","Saluta <em>la famiglia</em>"],
   /* ---------- Russian: current site text ---------- */
-  ["Rated <b>9.6</b> by our guests", "تقييم الضيوف <b>9.6</b>", "Оценка гостей <b>9,6</b>", "Von Gästen mit <b>9,6</b> bewertet", "Noté <b>9,6</b> par nos clients", "Valutato <b>9,6</b> dai nostri ospiti"],
+  ["Rated <b>9.2</b> by our guests", "تقييم الضيوف <b>9.2</b>", "Оценка гостей <b>9,2</b>", "Von Gästen mit <b>9,2</b> bewertet", "Noté <b>9,2</b> par nos clients", "Valutato <b>9,2</b> dai nostri ospiti"],
   ["Cookie settings", "إعدادات ملفات تعريف الارتباط", "Настройки cookie", "Cookie-Einstellungen", "Paramètres des cookies", "Impostazioni cookie"],
   ["Feerozu Magu, Thoddoo 09010<br>Alif Alif Atoll, Maldives", "فيروزو ماغو، ثودو 09010<br>أتول أليف أليف، المالديف", "Феерозу Магу, Тодду 09010<br>атолл Алиф-Алиф, Мальдивы", "Feerozu Magu, Thoddoo 09010<br>Alif-Alif-Atoll, Malediven", "Feerozu Magu, Thoddoo 09010<br>Atoll d’Alif Alif, Maldives", "Feerozu Magu, Thoddoo 09010<br>Atollo di Alif Alif, Maldive"],
   ["Thoddoo Haisha Inn. All rights reserved.", "Thoddoo Haisha Inn. جميع الحقوق محفوظة.", "Thoddoo Haisha Inn. Все права защищены.", "Thoddoo Haisha Inn. Alle Rechte vorbehalten.", "Thoddoo Haisha Inn. Tous droits réservés.", "Thoddoo Haisha Inn. Tutti i diritti riservati."],
