@@ -582,14 +582,14 @@ h1 em,h2 em,h3 em{font-weight:400;color:var(--lagoon)}
 /* ---------- inner page header v2: text panel + photo at natural proportions ---------- */
 .phero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:0;align-items:stretch;background:var(--cocoa);color:#fff}
 .phero::before{display:none}
-.phero>img{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:clamp(420px,62vh,620px);object-fit:cover;z-index:0;transform:none!important}
+.phero>img{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:100%;min-height:clamp(420px,62vh,620px);object-fit:cover;z-index:0;transform:none!important}
 .phero .wrap{grid-column:1;grid-row:1;max-width:none;margin:0;padding:clamp(56px,7vw,96px) clamp(28px,5vw,80px);justify-content:center;align-self:center}
 .phero .wrap::before{content:"";width:48px;height:1px;background:var(--apricot);order:-1}
 .phero h1{max-width:13ch}
 .phero .lead{max-width:460px}
 @media (max-width:900px){
   .phero{grid-template-columns:1fr}
-  .phero>img{grid-column:1;grid-row:1;height:auto;aspect-ratio:4/3}
+  .phero>img{grid-column:1;grid-row:1;height:auto;min-height:0;aspect-ratio:4/3}
   .phero .wrap{grid-row:2;padding:40px var(--gutter) 48px}
 }
 /* page photos: keep wide photos wide so they are not cropped and zoomed */
