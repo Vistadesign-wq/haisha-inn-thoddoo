@@ -1,0 +1,14 @@
+{
+  "name": "Thoddoo Haisha Inn",
+  "short_name": "Haisha Inn",
+  "description": "Family-run guesthouse on Thoddoo island, Alif Alif Atoll, Maldives.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5EF",
+  "theme_color": "#0F262D",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

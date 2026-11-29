@@ -10,7 +10,7 @@
   ["Your island home <em>is waiting</em>","بيتك في الجزيرة <em>بانتظارك</em>","Ваш дом на острове <em>ждёт вас</em>","Ihr Inselzuhause <em>wartet auf Sie</em>","Votre maison sur l’île <em>vous attend</em>","La tua casa sull’isola <em>ti aspetta</em>"],
   ["Message our family team on WhatsApp; we’ll help with dates, transfers and meals.","راسل فريقنا العائلي عبر واتساب؛ سنساعدك في التواريخ والتنقلات والوجبات.","Напишите нашей семейной команде в WhatsApp — поможем с датами, трансфером и питанием.","Schreiben Sie unserem Familienteam auf WhatsApp – wir helfen bei Daten, Transfers und Mahlzeiten.","Écrivez à notre équipe familiale sur WhatsApp : nous vous aidons pour les dates, les transferts et les repas.","Scrivi al nostro team di famiglia su WhatsApp: ti aiutiamo con date, transfer e pasti."],
   ["A family welcome, <em>every single day</em>","ترحيب عائلي <em>كل يوم</em>","Семейное гостеприимство <em>каждый день</em>","Familiäre Gastfreundschaft, <em>jeden Tag</em>","Un accueil familial, <em>chaque jour</em>","Un’accoglienza di famiglia, <em>ogni giorno</em>"],
-  ["Welcome to Haisha Inn","مرحبًا بكم في حيشة إن","Добро пожаловать в Haisha Inn","Willkommen im Haisha Inn","Bienvenue au Haisha Inn","Benvenuti all’Haisha Inn"],
+  ["Welcome to Thoddoo Haisha Inn", "مرحبًا بكم في ثودو حيشة إن", "Добро пожаловать в Thoddoo Haisha Inn", "Willkommen im Thoddoo Haisha Inn", "Bienvenue au Thoddoo Haisha Inn", "Benvenuti al Thoddoo Haisha Inn"],
   ["The garden island","جزيرة الحدائق","Остров-сад","Die Garteninsel","L’île jardin","L’isola giardino"],
   ["Fruit farms, coral reefs <em>and quiet beaches</em>","مزارع فاكهة وشعاب مرجانية <em>وشواطئ هادئة</em>","Фруктовые фермы, коралловые рифы <em>и тихие пляжи</em>","Obstfarmen, Korallenriffe <em>und ruhige Strände</em>","Vergers, récifs coralliens <em>et plages paisibles</em>","Frutteti, barriere coralline <em>e spiagge tranquille</em>"],
   ["Discover Thoddoo","اكتشف ثودو","Откройте Тодду","Thoddoo entdecken","Découvrir Thoddoo","Scopri Thoddoo"],
@@ -28,6 +28,10 @@
   ["Daily shared boats from the airport jetty to Thoddoo harbour.","قوارب مشتركة يومية من رصيف المطار إلى ميناء ثودو.","Ежедневные катера от причала аэропорта до гавани Тодду.","Tägliche Boote vom Flughafensteg zum Hafen von Thoddoo.","Bateaux partagés quotidiens de la jetée de l’aéroport au port de Thoddoo.","Barche condivise ogni giorno dal molo dell’aeroporto al porto di Thoddoo."],
   ["The budget option from Malé on set days of the week.","الخيار الاقتصادي من ماليه في أيام محددة من الأسبوع.","Бюджетный вариант из Мале по определённым дням недели.","Die günstige Variante ab Malé an festen Wochentagen.","L’option économique depuis Malé certains jours de la semaine.","L’opzione economica da Malé in giorni fissi della settimana."],
   ["Is there a seaplane to Thoddoo?", "هل توجد طائرة مائية إلى ثودو؟", "Летает ли гидросамолёт на Тодду?", "Gibt es ein Wasserflugzeug nach Thoddoo?", "Y a-t-il un hydravion pour Thoddoo ?", "C’è un idrovolante per Thoddoo?"],
+  ["Thoddoo island guide","دليل جزيرة ثودو","Путеводитель по Тодду","Thoddoo-Inselführer","Guide de l’île de Thoddoo","Guida all’isola di Thoddoo"],
+  ["Things to do","أنشطة","Чем заняться","Aktivitäten","Que faire","Cosa fare"],
+  ["Read our full Thoddoo island guide","اقرأ دليلنا الكامل لجزيرة ثودو","Читать полный путеводитель по Тодду","Unseren Thoddoo-Inselführer lesen","Lire notre guide complet de Thoddoo","Leggi la nostra guida completa di Thoddoo"],
+  ["See all things to do on Thoddoo","كل الأنشطة في ثودو","Все развлечения на Тодду","Alle Aktivitäten auf Thoddoo","Toutes les activités à Thoddoo","Tutte le attività a Thoddoo"],
   /* ---------- navigation & site chrome ---------- */
   ["Home","الرئيسية","Главная","Start","Accueil","Home"],
   ["Rooms","الغرف","Номера","Zimmer","Chambres","Camere"],
@@ -239,7 +243,7 @@
   ["Tropical","استوائي","Тропики","Tropisch","Tropical","Tropicale"],
   ["Play","تشغيل","Воспроизвести","Abspielen","Lecture","Riproduci"],
   /* ---------- Thoddoo Haisha Inn ---------- */
-  ["Family guesthouse · Thoddoo, Maldives","دار ضيافة عائلية · ثودو، جزر المالديف","Семейный гестхаус · Тодду, Мальдивы","Familien-Gästehaus · Thoddoo, Malediven","Maison d'hôtes familiale · Thoddoo, Maldives","Guesthouse di famiglia · Thoddoo, Maldive"],
+  ["Thoddoo Haisha Inn · Family guesthouse · Maldives", "Thoddoo Haisha Inn · دار ضيافة عائلية · جزر المالديف", "Thoddoo Haisha Inn · Семейный гестхаус · Мальдивы", "Thoddoo Haisha Inn · Familien-Gästehaus · Malediven", "Thoddoo Haisha Inn · Maison d’hôtes familiale · Maldives", "Thoddoo Haisha Inn · Guesthouse di famiglia · Maldive"],
   ["Come as a guest, <em>leave as family</em>","تعال ضيفًا، <em>وغادر فردًا من العائلة</em>","Приезжайте гостем, <em>уезжайте членом семьи</em>","Als Gast kommen, <em>als Familie gehen</em>","Arrivez en invité, <em>repartez en famille</em>","Arriva come ospite, <em>riparti come famiglia</em>"],
   ["Request a booking","اطلب حجزًا","Запросить бронь","Buchung anfragen","Demander une réservation","Richiedi una prenotazione"],
   ["See the room","شاهد الغرفة","Посмотреть номер","Zum Zimmer","Voir la chambre","Vedi la camera"],
@@ -274,7 +278,7 @@
   ["Getting to <em>Thoddoo</em>","الوصول إلى <em>ثودو</em>","Как добраться <em>до Тодду</em>","Anreise <em>nach Thoddoo</em>","Venir à <em>Thoddoo</em>","Come arrivare <em>a Thoddoo</em>"],
   ["Say hello <em>to the family</em>","سلّم <em>على العائلة</em>","Передайте привет <em>семье</em>","Sagen Sie <em>der Familie</em> Hallo","Dites bonjour <em>à la famille</em>","Saluta <em>la famiglia</em>"],
   /* ---------- Russian: current site text ---------- */
-  ["Rated <b>9.6</b> by our guests", "تقييم الضيوف <b>9.6</b>", "Оценка гостей <b>9,6</b>", "Von Gästen mit <b>9,6</b> bewertet", "Noté <b>9,6</b> par nos clients", "Valutato <b>9,6</b> dai nostri ospiti"],
+  ["Rated <b>9.2</b> by our guests", "تقييم الضيوف <b>9.2</b>", "Оценка гостей <b>9,2</b>", "Von Gästen mit <b>9,2</b> bewertet", "Noté <b>9,2</b> par nos clients", "Valutato <b>9,2</b> dai nostri ospiti"],
   ["Cookie settings", "إعدادات ملفات تعريف الارتباط", "Настройки cookie", "Cookie-Einstellungen", "Paramètres des cookies", "Impostazioni cookie"],
   ["Feerozu Magu, Thoddoo 09010<br>Alif Alif Atoll, Maldives", "فيروزو ماغو، ثودو 09010<br>أتول أليف أليف، المالديف", "Феерозу Магу, Тодду 09010<br>атолл Алиф-Алиф, Мальдивы", "Feerozu Magu, Thoddoo 09010<br>Alif-Alif-Atoll, Malediven", "Feerozu Magu, Thoddoo 09010<br>Atoll d’Alif Alif, Maldives", "Feerozu Magu, Thoddoo 09010<br>Atollo di Alif Alif, Maldive"],
   ["Thoddoo Haisha Inn. All rights reserved.", "Thoddoo Haisha Inn. جميع الحقوق محفوظة.", "Thoddoo Haisha Inn. Все права защищены.", "Thoddoo Haisha Inn. Alle Rechte vorbehalten.", "Thoddoo Haisha Inn. Tous droits réservés.", "Thoddoo Haisha Inn. Tutti i diritti riservati."],

@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://haishainnthoddoo.com/</loc><lastmod>2026-11-19</lastmod><priority>1.0</priority></url>
-  <url><loc>https://haishainnthoddoo.com/rooms.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/dining.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/experiences.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/reviews.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/plan.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/gallery.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/contact.html</loc><lastmod>2026-11-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://haishainnthoddoo.com/privacy.html</loc><lastmod>2026-11-19</lastmod><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://haishainnthoddoo.com/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p14.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p01.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p02.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p12.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/rooms.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p02.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p05.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p03.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/thoddoo-island.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p07.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p13.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/experiences.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p20.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p17.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p14.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p16.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/plan.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p16.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/dining.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://haishainnthoddoo.com/reviews.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://haishainnthoddoo.com/gallery.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p04.jpg</image:loc></image:image><image:image><image:loc>https://haishainnthoddoo.com/assets/p18.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/contact.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority><image:image><image:loc>https://haishainnthoddoo.com/assets/p19.jpg</image:loc></image:image></url>
+  <url><loc>https://haishainnthoddoo.com/privacy.html</loc><lastmod>2026-11-29</lastmod><priority>0.3</priority></url>
 </urlset>
